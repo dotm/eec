@@ -1,0 +1,553 @@
+[
+  {
+    "id": "se-14",
+    "title": "Senior MERN Stack Developer",
+    "employerName": "SupportFinity",
+    "pubDate": "13 Apr 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": ["MongoDB", "Express.js", "React", "Node.js"],
+    "bonusQualifications": ["RESTful API", "Dynamic Web App", "Git"],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4209068217"
+      }
+    ],
+    "department": "Software Engineering"
+  },
+  {
+    "id": "se-13",
+    "title": "Mid-Level Full-Stack Engineer",
+    "employerName": "GrabaSoft",
+    "pubDate": "13 Apr 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": ["Years of experience: 2-4", "Python"],
+    "bonusQualifications": [
+      "Agile", "PostgreSQL", "NoSQL"
+    ],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4207534362"
+      }
+    ],
+    "department": "Software Engineering"
+  },
+  {
+    "id": "sm-14",
+    "title": "Digital Marketing Lead",
+    "employerName": "Watershed",
+    "pubDate": "13 Apr 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": [
+      "Years of experience: 5+", "B2B Demand Generation",
+      "Campaign Management", "BI Tools"
+    ],
+    "bonusQualifications": [
+      "Marketo", "HubSpot"
+    ],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4207404647"
+      }
+    ],
+    "department": "Sales/Marketing/BizDev"
+  },
+  {
+    "id": "sm-13",
+    "title": "Marketing Writer",
+    "employerName": "Leggeacy Investments Limited",
+    "pubDate": "13 Apr 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": [
+      "Content Writing", "Content Strategy", "Digital Marketing"
+    ],
+    "bonusQualifications": [],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4206748638"
+      }
+    ],
+    "department": "Sales/Marketing/BizDev"
+  },
+  {
+    "id": "se-12",
+    "title": "Senior Backend Engineer",
+    "employerName": "Guidewheel",
+    "pubDate": "26 Mar 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": ["Years of experience: 7+"],
+    "bonusQualifications": ["GCP", "PostgreSQL", "Redis", "Heroku", "Node", "Vue", "Typescript", "Big Table", "RabbitMQ", "Twillio", "Sendgrid"],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4193304415"
+      }
+    ],
+    "department": "Software Engineering"
+  },
+  {
+    "id": "se-11",
+    "title": "Senior Software Engineer, Auto Retail",
+    "employerName": "Upstart",
+    "pubDate": "26 Mar 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": ["Years of experience: 6+", "NodeJS", "Typescript", "React"],
+    "bonusQualifications": [
+      "Mobile Web", "Cloud Computing", "NextJS", "Vercel"
+    ],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4173189518"
+      }
+    ],
+    "department": "Software Engineering"
+  },
+  {
+    "id": "sm-12",
+    "title": "Experienced E-commerce Manager",
+    "employerName": "Vilgain",
+    "pubDate": "26 Mar 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": [
+      "Online Store Management", "Performance Marketing",
+      "SEO", "CRO", "UX", "Google Analytics",
+      "Market Expansion", "Localization"
+    ],
+    "bonusQualifications": [
+      "Domain of D2C Brand", "Domain of Health", "Domain of Nutrition", "Domain of Fitness"
+    ],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4193863055"
+      }
+    ],
+    "department": "Sales/Marketing/BizDev"
+  },
+  {
+    "id": "sm-11",
+    "title": "Growth Associate",
+    "employerName": "ElevenLabs",
+    "pubDate": "25 Mar 2025",
+    "locationOfOrigin": "Atlanta, Georgia, United States",
+    "employerImage": null,
+    "mandatoryQualifications": [
+      "Project Management", "Marketing Automation",
+      "Copywriting", "Domain of AI"
+    ],
+    "bonusQualifications": [],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4194231364"
+      }
+    ],
+    "department": "Sales/Marketing/BizDev"
+  },
+  {
+    "id": "se-10",
+    "title": "Full Stack Software Engineer 4 - Game Lifecycle Engineering",
+    "employerName": "Netflix",
+    "pubDate": "25 Mar 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": ["Years of experience: 4+", "TypeScript", "JavaScript", "React"],
+    "bonusQualifications": ["Domain of Gaming", "React", "GraphQL"],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4190181205"
+      }
+    ],
+    "department": "Software Engineering"
+  },
+  {
+    "id": "se-9",
+    "title": "Senior Software Engineer",
+    "employerName": "Dr. B",
+    "pubDate": "25 Mar 2025",
+    "locationOfOrigin": "New York, United States",
+    "employerImage": null,
+    "mandatoryQualifications": [],
+    "bonusQualifications": [
+      "NextJS", "TypeScript", "tRPC", "Serverless", "NodeJS",
+      "PostgreSQL", "Snowflake", "Event-driven", "Domain-driven Design",
+      "AWS", "CDK", "GitHub Actions"
+    ],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4190572434"
+      }
+    ],
+    "department": "Software Engineering"
+  },
+  {
+    "id": "sm-10",
+    "title": "Graphic Designer, Growth",
+    "employerName": "Everyday Dose",
+    "pubDate": "25 Mar 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": [
+      "Years of experience: 3-5", "Graphic Design", "Figma", "Adobe Premiere Pro",
+      "Adobe After Effects", "Ad Creative"
+    ],
+    "bonusQualifications": [
+      "Growth", "Performance Marketing", "Direct-response", "CTA Design", "Visual Hierarchy", "Conversion Principles"
+    ],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4190159326"
+      }
+    ],
+    "department": "Sales/Marketing/BizDev"
+  },
+  {
+    "id": "sm-9",
+    "title": "Google & Meta Advertising Specialist",
+    "employerName": "Force Marketing",
+    "pubDate": "25 Mar 2025",
+    "locationOfOrigin": "Atlanta, Georgia, United States",
+    "employerImage": null,
+    "mandatoryQualifications": [
+      "Years of experience: 3+", "Google Ads", "Facebook Ads Manager", "Google Analytics"
+    ],
+    "bonusQualifications": [
+      "Programmatic Advertising"
+    ],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4189716373"
+      }
+    ],
+    "department": "Sales/Marketing/BizDev"
+  },
+  {
+    "id": "se-8",
+    "title": "Full-Stack Developer",
+    "employerName": "iConsultera",
+    "pubDate": "24 Mar 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": [],
+    "bonusQualifications": [
+      "React", "Angular", "Vue.js", "Node.js", "Django", "Spring Boot", ".NET", "PostgreSQL", "MongoDB", "SQL Server",
+      "AWS", "Azure", "GCP", "Docker", "Kubernetes"
+    ],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4187794507"
+      }
+    ],
+    "department": "Software Engineering"
+  },
+  {
+    "id": "se-7",
+    "title": "Backend Engineer - Mid-Senior Level (Golang)",
+    "employerName": "G2i Inc.",
+    "pubDate": "24 Mar 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": [],
+    "bonusQualifications": [
+      "Golang", "Java", "Scala", "Ruby", "Python", "Domain of Experimentation", "Domain of Statistics",
+      "RESTful APIs", "Data Ingestion", "Networking Technologies"
+    ],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4187774958"
+      }
+    ],
+    "department": "Software Engineering"
+  },
+  {
+    "id": "sm-8",
+    "title": "Online Business Development",
+    "employerName": "JobtifyAI",
+    "pubDate": "24 Mar 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": [
+      "Social Media Marketing", "Community Management", "Written Communication", "Verbal Communication",
+      "Content Creation", "Domain of Job Search", "Domain of Career"
+    ],
+    "bonusQualifications": [
+      "Digital Marketing Analytics", "Reporting Tools",
+      "Outbound Marketing", "Inbound Marketing",
+      "Blog Writing"
+    ],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4187747466"
+      }
+    ],
+    "department": "Sales/Marketing/BizDev"
+  },
+  {
+    "id": "sm-7",
+    "title": "Social Media Manager",
+    "employerName": "THE/STUDIO",
+    "pubDate": "24 Mar 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": [
+      "Video Content Creation", "Social Media Management", "Graphic Design",
+      "Performance Analysis", "User-Generated Content", "Influencer Partnership",
+      "Content Planning and Strategy"
+    ],
+    "bonusQualifications": [
+      "Instagram", "Facebook", "TikTok", "LinkedIn", "YouTube Shorts",
+      "CapCut", "Adobe Premiere Pro", "Final Cut Pro", "Photoshop"
+    ],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4192060351"
+      }
+    ],
+    "department": "Sales/Marketing/BizDev"
+  },
+  {
+    "id": "se-6",
+    "title": "Software Engineer",
+    "employerName": "Maven AGI",
+    "pubDate": "23 Mar 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": ["Years of experience: 3+"],
+    "bonusQualifications": ["Java", "TypeScript", "Python", "JavaScript", "Agile", "Scrum", "Database", "Cloud", "Git", "Web Framework"],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4191211929"
+      }
+    ],
+    "department": "Software Engineering"
+  },
+  {
+    "id": "se-5",
+    "title": "Software Engineer, Frontend (Coinbase One)",
+    "employerName": "Coinbase",
+    "pubDate": "23 Mar 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": ["Years of experience: 2+", "JavaScript", "React"],
+    "bonusQualifications": ["Application Security (2FA)", "Ethereum", "ENS", "dApps", "Domain of Crypto", "Domain of Financial Exchange"],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4089515367"
+      }
+    ],
+    "department": "Software Engineering"
+  },
+  {
+    "id": "se-4",
+    "title": "Full Stack Engineer",
+    "employerName": "Gravity",
+    "pubDate": "23 Mar 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": ["Years of experience: 5+"],
+    "bonusQualifications": ["Full-stack", "AWS", "Terraform"],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4189133109"
+      }
+    ],
+    "department": "Software Engineering"
+  },
+  {
+    "id": "sm-6",
+    "title": "SEO Team Lead",
+    "employerName": "Leadtech Group",
+    "pubDate": "23 Mar 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": [
+      "Years of experience: 5+", "Years of leadership: 2+", "Project Management", "SEO Strategy",
+      "Technical SEO", "Content Optimization", "Link Building",
+      "Google Analytics", "Google Tag Manager", "SEMrush", "Ahrefs", "Screaming Frog"
+    ],
+    "bonusQualifications": ["WordPress", "Gatsby", "Next.js", "Astro", "JavaScript", "HTML", "CSS"],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4191755067"
+      }
+    ],
+    "department": "Sales/Marketing/BizDev"
+  },
+  {
+    "id": "sm-5",
+    "title": "Social Media Content Creator",
+    "employerName": "99 Web and Graphics Creation",
+    "pubDate": "23 Mar 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": [
+      "Instagram", "TikTok", "Short-form", "Camera-ready", "Storytelling"
+    ],
+    "bonusQualifications": ["Domain of Branding", "Domain of Web Design", "Domain of Digital Business Growth"],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4189513104"
+      }
+    ],
+    "department": "Sales/Marketing/BizDev"
+  },
+  {
+    "id": "sm-4",
+    "title": "Business Development Executive",
+    "employerName": "Brandy Inc.",
+    "pubDate": "23 Mar 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": ["Years of experience: 2-5", "Communication", "Negotiation", "Interpersonal"],
+    "bonusQualifications": [
+      "Business Development", "Sales", "Account Management",
+      "Digital Marketing", "Online Reputation Management", "Lead Generation",
+      "SEO", "Digital PR", "Crisis Management"
+    ],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4187390277"
+      }
+    ],
+    "department": "Sales/Marketing/BizDev"
+  },
+  {
+    "id": "se-3",
+    "title": "Software Engineer, One@Work",
+    "employerName": "OnePay",
+    "pubDate": "22 Mar 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": ["Years of experience: 10+"],
+    "bonusQualifications": ["Node", "TypeScript", "Kubernetes", "AWS", "Functional Programming"],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4119994395"
+      }
+    ],
+    "department": "Software Engineering"
+  },
+  {
+    "id": "se-2",
+    "title": "Senior Full Stack Engineer",
+    "employerName": "Maze",
+    "pubDate": "22 Mar 2025",
+    "locationOfOrigin": "United States",
+    "employerImage": null,
+    "mandatoryQualifications": ["Node.js", "React", "PostgreSQL"],
+    "bonusQualifications": ["Next.js", "NestJS", "GraphQL", "TypeScript", "AWS", "Kubernetes", "UI", "UX", "Domain of Research"],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4188333926"
+      }
+    ],
+    "department": "Software Engineering"
+  },
+  {
+    "id": "se-1",
+    "title": "Sr. Software Engineer, Banking (Backend)",
+    "employerName": "Varo Bank",
+    "pubDate": "22 Mar 2025",
+    "locationOfOrigin":"San Francisco, California, United States",
+    "employerImage": null,
+    "mandatoryQualifications": ["Years of experience: 3+", "Java"],
+    "bonusQualifications": ["Kotlin", "Spring Boot", "AWS", "PostgreSQL", "Kafka", "Airflow", "Kubernetes", "Istio", "Gitlab", "Grafana", "Loki", "React", "Athena"],
+    "links": [
+      {
+        "title": "LinkedIn Jobs",
+        "href": "https://www.linkedin.com/jobs/view/4190779635"
+      }
+    ],
+    "department": "Software Engineering"
+  },
+  {
+    "id": "sm-3",
+    "title": "Account Executive",
+    "employerName": "Almabase",
+    "pubDate": "22 Mar 2025",
+    "locationOfOrigin":"San Francisco, California, United States",
+    "employerImage": null,
+    "mandatoryQualifications": ["Years of experience: 2-3", "Presenting", "Networking"],
+    "bonusQualifications": [
+      "B2B Sales", "Fundraising", "Domain of Non-profit", "Domain of Education", "CRM",
+      "Solution Selling", "Consultative Sales Methodology"
+    ],
+    "links": [
+      {
+        "title": "We Work Remotely",
+        "href": "https://weworkremotely.com/remote-jobs/almabase-account-executive"
+      }
+    ],
+    "department": "Sales/Marketing/BizDev"
+  },
+  {
+    "id": "sm-2",
+    "title": "Video Editor – Short-Form Content",
+    "employerName": "Defiant, Inc.",
+    "pubDate": "22 Mar 2025",
+    "locationOfOrigin":"Seattle, Washington, United States",
+    "employerImage": null,
+    "mandatoryQualifications": ["Years of experience: 1+", "Short-form", "Davinci Resolve"],
+    "bonusQualifications": [
+      "Adobe Premiere Pro", "After Effects", "CapCut",
+      "Motion Graphics", "Typography", "Sound Design", "Analytics", "WordPress",
+      "Domain of Web Development",
+      "Domain of Web Cybersecurity",
+      "Domain of Information Technology"
+    ],
+    "links": [
+      {
+        "title": "We Work Remotely",
+        "href": "https://weworkremotely.com/remote-jobs/defiant-inc-video-editor-short-form-content"
+      }
+    ],
+    "department": "Sales/Marketing/BizDev"
+  },
+  {
+    "id": "sm-1",
+    "title": "Social Media Manager",
+    "employerName": "Patchstack",
+    "pubDate": "22 Mar 2025",
+    "locationOfOrigin":"Estonia",
+    "employerImage": null,
+    "mandatoryQualifications": ["Video Creation", "Video Editing", "Social Media Marketing", "Content Strategy", "Content Planning"],
+    "bonusQualifications": [
+      "Adobe Premiere Pro", "After Effects", "Final Cut",
+      "Social Media Ads"
+    ],
+    "links": [
+      {
+        "title": "We Work Remotely",
+        "href": "https://weworkremotely.com/remote-jobs/patchstack-social-media-manager"
+      }
+    ],
+    "department": "Sales/Marketing/BizDev"
+  }
+]

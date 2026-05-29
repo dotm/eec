@@ -1,0 +1,29 @@
+---
+import TabPanelForIncludedExcluded from '../../components/TabPanelForIncludedExcluded.astro';
+import TabPanelForJakarta from '../../components/TabPanelForJakarta.astro';
+import TabPanelForStandardAccommodation from '../../components/TabPanelForStandardAccommodation.astro';
+import AccommodationOfferingLayout from '../../layouts/AccommodationOfferingLayout.astro';
+
+const topImageURL = "/offerings/bustling-metro-standard-top.webp"
+const mainImageURL = "/offerings/bustling-metro-standard-front.jpeg"
+const offeringName = "Bustling Metro - Standard Package"
+const offeringDescription = "Jakarta, the capital city of Indonesia, with its modern, diverse, fast-paced, and dynamic culture. A popular choice among foreigners."
+const offeringPrice = "Price per year per person for the base offering: USD 7500 - USD 8500"
+
+---
+<AccommodationOfferingLayout
+  topImageURL={topImageURL}
+  offeringName={offeringName}
+  offeringDescription={offeringDescription}
+  offeringPrice={offeringPrice}
+>
+  <Fragment slot="accommodation-section">
+    <TabPanelForStandardAccommodation mainImageURL={mainImageURL} />
+  </Fragment>
+  <Fragment slot="city-section">
+    <TabPanelForJakarta />
+  </Fragment>
+  <Fragment slot="included-excluded-section">
+    <TabPanelForIncludedExcluded />
+  </Fragment>
+</AccommodationOfferingLayout>

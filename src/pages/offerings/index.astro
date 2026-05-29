@@ -1,0 +1,153 @@
+---
+import { CONTACT_US_URL } from '../../constenum';
+import MainWebLayout from '../../layouts/MainWebLayout.astro';
+---
+
+<MainWebLayout title={"Service offerings"}>
+  <div class="bg-white">
+    <div class="mx-auto max-w-2xl px-4 py-12 sm:px-6 sm:py-18 lg:max-w-7xl lg:px-8">
+      <h2 class="text-center text-2xl font-bold tracking-tight text-gray-900 mb-[8px]">
+        Service offerings
+      </h2>
+      <p class="text-center text-lg text-gray-500 mb-[18px]">
+        Here are the available service options and tiers. Please select the one that best fits your needs and contact us for more details.
+      </p>
+  
+      <div class="grid grid-cols-1 gap-y-4 sm:grid-cols-2 sm:gap-x-6 sm:gap-y-10 lg:grid-cols-3 lg:gap-x-8">
+        <div class="group relative flex flex-col overflow-hidden rounded-lg border border-gray-200 bg-white">
+          <img src="/offerings/lively-suburb-standard-front.webp" class="bg-gray-200 object-cover group-hover:opacity-75 sm:aspect-auto h-60">
+          <div class="flex flex-1 flex-col space-y-2 p-4">
+            <h3 class="text-sm font-medium text-gray-900">
+              <a href="/offerings/lively-suburb-standard-package">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+                Lively Suburb - Standard Package
+              </a>
+            </h3>
+            <p class="text-sm text-gray-500">
+              A vibrant yet uncrowded suburb offering many leisure activities beyond work. Standard-level accommodation. Located near Jakarta (South Tangerang).
+            </p>
+            <div class="flex flex-1 flex-col justify-end">
+              <p class="text-sm italic text-gray-500">Price per year per person (in USD)</p>
+              <p class="text-base font-medium text-gray-900">$5250-6250</p>
+            </div>
+            <button class="flex group-hover:opacity-75 w-full items-center justify-center rounded-md bg-indigo-600 px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600">
+              Learn More
+            </buttona>
+          </div>
+        </div>
+
+        <div class="group relative flex flex-col overflow-hidden rounded-lg border border-gray-200 bg-white">
+          <img src="/offerings/bustling-metro-standard-front.jpeg" class="bg-gray-200 object-cover group-hover:opacity-75 sm:aspect-auto h-60">
+          <div class="flex flex-1 flex-col space-y-2 p-4">
+            <h3 class="text-sm font-medium text-gray-900">
+              <a href="/offerings/bustling-metro-standard-package">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+                Bustling Metro - Standard Package
+              </a>
+            </h3>
+            <p class="text-sm text-gray-500">
+              Jakarta, the capital city of Indonesia, with its modern, diverse, fast-paced, and dynamic culture. A popular choice among foreigners.
+            </p>
+            <div class="flex flex-1 flex-col justify-end">
+              <p class="text-sm italic text-gray-500">Price per year per person (in USD)</p>
+              <p class="text-base font-medium text-gray-900">$7500-8500</p>
+            </div>
+            <button class="flex group-hover:opacity-75 w-full items-center justify-center rounded-md bg-indigo-600 px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600">
+              Learn More
+            </buttona>
+          </div>
+        </div>
+
+        <div class="group relative flex flex-col overflow-hidden rounded-lg border border-gray-200 bg-white">
+          <img src="/offerings/lively-suburb-hustler-front.jpg" class="bg-gray-200 object-cover group-hover:opacity-75 sm:aspect-auto h-60">
+          <div class="flex flex-1 flex-col space-y-2 p-4">
+            <h3 class="text-sm font-medium text-gray-900">
+              <a href="/offerings/lively-suburb-hustler-package">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+                Lively Suburb - Hustler Package
+              </a>
+            </h3>
+            <p class="text-sm text-gray-500">
+              For those looking to accelerate their financial goals. Compact yet comfortable accommodations. Located near Jakarta (South Tangerang).
+            </p>
+            <div class="flex flex-1 flex-col justify-end">
+              <p class="text-sm italic text-gray-500">Price per year per person (in USD)</p>
+              <p class="text-base font-medium text-gray-900">$3750-4750</p>
+            </div>
+            <button class="flex group-hover:opacity-75 w-full items-center justify-center rounded-md bg-indigo-600 px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600">
+              Learn More
+            </buttona>
+          </div>
+        </div>
+
+        <div class="group relative flex flex-col overflow-hidden rounded-lg border border-gray-200 bg-white">
+          <img src="/offerings/bustling-metro-high-end-front.jpg" class="bg-gray-200 object-cover group-hover:opacity-75 sm:aspect-auto h-60">
+          <div class="flex flex-1 flex-col space-y-2 p-4">
+            <h3 class="text-sm font-medium text-gray-900">
+              <a href="/offerings/bustling-metro-high-end-package">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+                Bustling Metro - High-End Package
+              </a>
+            </h3>
+            <p class="text-sm text-gray-500">
+              Live and work at your best from Jakarta with our finest accommodation and with the top-tier of our concierge service.
+            </p>
+            <div class="flex flex-1 flex-col justify-end">
+              <p class="text-sm italic text-gray-500">Price per year per person (in USD)</p>
+              <p class="text-base font-medium text-gray-900">$15000-18750</p>
+            </div>
+            <button class="flex group-hover:opacity-75 w-full items-center justify-center rounded-md bg-indigo-600 px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600">
+              Learn More
+            </buttona>
+          </div>
+        </div>
+
+        <div class="group relative flex flex-col overflow-hidden rounded-lg border border-gray-200 bg-white">
+          <img src="/offerings/visa-application.jpg" class="bg-gray-200 object-cover group-hover:opacity-75 sm:aspect-auto h-60">
+          <div class="flex flex-1 flex-col space-y-2 p-4">
+            <h3 class="text-sm font-medium text-gray-900">
+              <a href="/offerings/visa-application-service">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+                Visa Application Service
+              </a>
+            </h3>
+            <p class="text-sm text-gray-500">
+              Save your time and let us handle your visa application for you. You just need to provide us with the required documents.
+            </p>
+            <div class="flex flex-1 flex-col justify-end">
+              <p class="text-sm italic text-gray-500">One-time fee per person excluding renewal (in USD)</p>
+              <p class="text-base font-medium text-gray-900">$675</p>
+            </div>
+            <button class="flex group-hover:opacity-75 w-full items-center justify-center rounded-md bg-indigo-600 px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600">
+              Learn More
+            </buttona>
+          </div>
+        </div>
+
+        <div class="group relative flex flex-col overflow-hidden rounded-lg border border-gray-200 bg-white">
+          <img src="/offerings/contact-us.jpg" class="bg-gray-200 object-cover group-hover:opacity-75 sm:aspect-auto h-60">
+          <div class="flex flex-1 flex-col space-y-2 p-4">
+            <h3 class="text-sm font-medium text-gray-900">
+              <a href={CONTACT_US_URL} target="_blank">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+                Have Suggestions?
+              </a>
+            </h3>
+            <p class="text-sm text-gray-500">
+              We're continuously trying to add more offerings to better serve your personalized need. Don't hesitate to contact us if you have any questions or suggestions in mind.
+            </p>
+            <div class="flex flex-1 flex-col justify-end">
+              <p class="text-sm italic text-gray-500"></p>
+              <p class="text-base font-medium text-gray-900"></p>
+            </div>
+            <button class="flex group-hover:opacity-75 w-full items-center justify-center rounded-md bg-indigo-600 px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600">
+              Contact Us
+            </buttona>
+          </div>
+        </div>
+  
+        <!-- More products... -->
+      </div>
+    </div>
+  </div>  
+</MainWebLayout>

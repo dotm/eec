@@ -1,0 +1,29 @@
+---
+import TabPanelForIncludedExcluded from '../../components/TabPanelForIncludedExcluded.astro';
+import TabPanelForSouthTangerang from '../../components/TabPanelForSouthTangerang.astro';
+import TabPanelForStandardAccommodation from '../../components/TabPanelForStandardAccommodation.astro';
+import AccommodationOfferingLayout from '../../layouts/AccommodationOfferingLayout.astro';
+
+const topImageURL = "/offerings/lively-suburb-standard-top.jpg"
+const mainImageURL = "/offerings/lively-suburb-standard-front.webp"
+const offeringName = "Lively Suburb - Standard Package"
+const offeringDescription = "A vibrant yet uncrowded suburb offering many leisure activities beyond work. Standard-level accommodation. Located near Jakarta (South Tangerang)."
+const offeringPrice = "Price per year per person for the base offering: USD 5250 - USD 6250"
+
+---
+<AccommodationOfferingLayout
+  topImageURL={topImageURL}
+  offeringName={offeringName}
+  offeringDescription={offeringDescription}
+  offeringPrice={offeringPrice}
+>
+  <Fragment slot="accommodation-section">
+    <TabPanelForStandardAccommodation mainImageURL={mainImageURL}/>
+  </Fragment>
+  <Fragment slot="city-section">
+    <TabPanelForSouthTangerang />
+  </Fragment>
+  <Fragment slot="included-excluded-section">
+    <TabPanelForIncludedExcluded />
+  </Fragment>
+</AccommodationOfferingLayout>

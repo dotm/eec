@@ -1,0 +1,143 @@
+---
+import MainWebLayout from '../../layouts/MainWebLayout.astro';
+---
+
+<MainWebLayout title={"Contact us"}>
+  <div class="relative bg-white">
+    <div class="lg:absolute lg:inset-0 lg:left-1/2">
+      <img class="h-64 w-full bg-gray-50 object-cover sm:h-80 lg:absolute lg:h-full" src="/contact-us-image.webp" alt="">
+    </div>
+    <div class="pb-6 pt-16 sm:pb-8 sm:pt-24 lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-2 lg:pb-[60px] lg:pt-[70px]">
+      <div class="px-6 lg:px-8">
+        <div class="mx-auto max-w-xl lg:mx-0 lg:max-w-lg">
+          <h2 class="text-pretty text-4xl font-semibold tracking-tight text-gray-900 sm:text-5xl">
+            Contact Us
+          </h2>
+          <p class="mt-2 text-lg/8 text-gray-600">
+            We'll safeguard your contact details with strict access control to ensure privacy.
+          </p>
+          <form id="contact-us-form" class="mt-16">
+            <div class="grid grid-cols-1 gap-x-8 gap-y-6 sm:grid-cols-2">
+              <div class="sm:col-span-2">
+                <label for="fullName" class="block text-sm/6 font-semibold text-gray-900">Full Name</label>
+                <div class="mt-2.5">
+                  <input required type="text" name="fullName" id="fullName" autocomplete="name" class="text-sm block w-full rounded-md bg-white px-3.5 py-2 text-base text-gray-900 outline outline-1 -outline-offset-1 outline-gray-300 placeholder:text-gray-400 focus:outline focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-600">
+                  <p class="text-sm text-gray-500">
+                    How would you like to be addressed? Please include any titles (Mr., Ms., Mrs., Dr., etc.) or suffixes you prefer.
+                  </p>
+                </div>
+              </div>
+              <div class="sm:col-span-2">
+                <div class="flex justify-between text-sm/6">
+                  <label for="contactDetails" class="block text-sm/6 font-semibold text-gray-900">Contact Details</label>
+                </div>
+                <div class="mt-2.5">
+                  <textarea
+                    id="contactDetails" name="contactDetails" rows="4" aria-describedby="contactDetails" required
+                    placeholder="Example:\nTelegram: @your_username\nEmail: your@email.com"
+                    class="min-h-[120px] text-sm block w-full rounded-md bg-white px-3.5 py-2 text-base text-gray-900 outline outline-1 -outline-offset-1 outline-gray-300 placeholder:text-gray-400 focus:outline focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-600"
+                  ></textarea>
+                  <p class="text-sm text-gray-500">
+                    How can we contact you back? Don't forget to input the communication channel name (Telegram, Email, etc.) or we won't be able to reach back to you.
+                  </p>
+                </div>
+              </div>
+              <div class="sm:col-span-2">
+                <div class="flex justify-between text-sm/6">
+                  <label for="message" class="block text-sm/6 font-semibold text-gray-900">Message</label>
+                </div>
+                <div class="mt-2.5">
+                  <textarea
+                    id="message" name="message" rows="4" aria-describedby="message-description" required
+                    placeholder="Examples: questions, problems, new offering suggestions, stopping newsletter subscription, anything regarding our website/service."
+                    class="min-h-[120px] text-sm block w-full rounded-md bg-white px-3.5 py-2 text-base text-gray-900 outline outline-1 -outline-offset-1 outline-gray-300 placeholder:text-gray-400 focus:outline focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-600"
+                  ></textarea>
+                  <p class="text-sm text-gray-500">
+                    How can we help you? What do you want to tell us about?
+                  </p>
+                </div>
+              </div>
+              <div class="sm:col-span-2">
+                <div class="flex justify-between text-sm/6">
+                  <label for="secretPhrase" class="block font-semibold text-gray-900">Secret Phrase</label>
+                </div>
+                <div class="mt-2.5">
+                  <input required type="text" name="secretPhrase" id="secretPhrase" class="text-sm block w-full rounded-md bg-white px-3.5 py-2 text-base text-gray-900 outline outline-1 -outline-offset-1 outline-gray-300 placeholder:text-gray-400 focus:outline focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-600">
+                  <p class="text-sm text-gray-500">
+                    Please provide a memorable phrase of your choice, such as: blue elephants love jazz.
+                    We'll include this phrase in our first response so that you know it's really us (and not scammer/imposter).
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="mt-10 flex justify-end border-t border-gray-900/10 pt-8">
+              <button id="contact-us-submit-button" type="submit" class="rounded-md bg-indigo-600 px-3.5 py-2.5 text-center text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600">Send message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    import { CONTACT_US_BACKEND_URL, CONTACT_US_GFORM_URL, LOCAL_STORAGE_KEY_FOR_CONTACT_US } from "../../constenum";
+
+    const defaultFormValue = JSON.parse(localStorage.getItem(LOCAL_STORAGE_KEY_FOR_CONTACT_US) ?? "{}")
+    if(document.getElementById("fullName")){
+      (document.getElementById("fullName") as HTMLInputElement).value = defaultFormValue.fullName ?? ""
+    }
+    if(document.getElementById("contactDetails")){
+      (document.getElementById("contactDetails") as HTMLInputElement).value = defaultFormValue.contactDetails ?? ""
+    }
+    if(document.getElementById("message")){
+      (document.getElementById("message") as HTMLInputElement).value = defaultFormValue.message ?? ""
+    }
+    if(document.getElementById("secretPhrase")){
+      (document.getElementById("secretPhrase") as HTMLInputElement).value = defaultFormValue.secretPhrase ?? ""
+    }
+
+    document.getElementById("contact-us-form")?.addEventListener("submit", async (event) => {
+      event.preventDefault()
+			try {
+        (document.getElementById("contact-us-submit-button") as HTMLButtonElement).disabled = true
+        const formData = new FormData(event.target as HTMLFormElement)
+        const requestBody = {
+          fullName: formData.get("fullName"),
+          contactDetails: formData.get("contactDetails"),
+          message: formData.get("message"),
+          secretPhrase: formData.get("secretPhrase"),
+        }
+
+        const response = await fetch(CONTACT_US_BACKEND_URL, {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify(requestBody)
+        });
+        const body = await response.json()
+				if(response.status === 200) {
+          alert(`${body.message}. Thank you.\nWe'll get back to you as soon as possible. But don't hesitate to contact us again if necessary.`);
+        }else{
+          alert(`Error: ${body.message}. We'll really appreciate it if you contact us through this link to report this error: ${CONTACT_US_GFORM_URL}`);
+        }
+        localStorage.setItem(LOCAL_STORAGE_KEY_FOR_CONTACT_US, JSON.stringify({
+          fullName: requestBody.fullName,
+          contactDetails: requestBody.contactDetails,
+        }))
+			} catch (error) {
+        alert(`Error: ${JSON.stringify(error)}. We'll really appreciate it if you contact us to report this error.`);
+			} finally {
+        (document.getElementById("contact-us-submit-button") as HTMLButtonElement).disabled = false
+      }
+		});
+    document.getElementById("contact-us-form")?.addEventListener("change", async (event) => {
+      event.preventDefault()
+      const formData = new FormData(document.getElementById("contact-us-form") as HTMLFormElement)
+      const requestBody = {
+        fullName: formData.get("fullName"),
+        contactDetails: formData.get("contactDetails"),
+        message: formData.get("message"),
+        secretPhrase: formData.get("secretPhrase"),
+      }
+      localStorage.setItem(LOCAL_STORAGE_KEY_FOR_CONTACT_US, JSON.stringify(requestBody))
+		});
+	</script>
+</MainWebLayout>

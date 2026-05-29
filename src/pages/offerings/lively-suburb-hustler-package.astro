@@ -1,0 +1,41 @@
+---
+import TabPanelForIncludedExcluded from '../../components/TabPanelForIncludedExcluded.astro';
+import TabPanelForSouthTangerang from '../../components/TabPanelForSouthTangerang.astro';
+import AccommodationOfferingLayout from '../../layouts/AccommodationOfferingLayout.astro';
+
+const topImageURL = "/offerings/lively-suburb-standard-top.jpg"
+const mainImageURL = "/offerings/lively-suburb-hustler-front.jpg"
+const offeringName = "Lively Suburb - Hustler Package"
+const offeringDescription = "For those looking to accelerate their financial goals. Compact yet comfortable accommodations. Located near Jakarta (South Tangerang)."
+const offeringPrice = "Price per year per person for the base offering: USD 3750 - USD 4750"
+
+---
+<AccommodationOfferingLayout
+  topImageURL={topImageURL}
+  offeringName={offeringName}
+  offeringDescription={offeringDescription}
+  offeringPrice={offeringPrice}
+>
+  <Fragment slot="accommodation-section">
+    <div class="mt-6 lg:col-span-5 lg:mt-0">
+      <h3 class="text-lg font-medium text-gray-900">
+        Hustler-Level Accommodation
+      </h3>
+      <p class="mt-2 text-sm text-gray-500">
+        Our hustler accommodation meets the bare minimum of cleanliness while prioritizing affordability. It may sacrifice non-essential comforts such as larger living spaces, a quieter environment, newer buildings, or full amenities.
+      </p>
+      <p class="mt-2 text-sm text-gray-500">
+        Want to cut your cost even more? Read this article on <a class="underline" href="/blog/how-to-diy-and-bypass-our-service-and-why-not-to-do-it">how to DIY and bypass our service (and why not to do it).</a>
+      </p>
+    </div>
+    <div class="lg:col-span-7">
+      <img src={mainImageURL} class="w-full rounded-lg bg-gray-100 object-cover">
+    </div>
+  </Fragment>
+  <Fragment slot="city-section">
+    <TabPanelForSouthTangerang />
+  </Fragment>
+  <Fragment slot="included-excluded-section">
+    <TabPanelForIncludedExcluded />
+  </Fragment>
+</AccommodationOfferingLayout>

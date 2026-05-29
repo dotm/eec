@@ -1,0 +1,207 @@
+---
+import MainWebLayout from '../../layouts/MainWebLayout.astro';
+import { CONTACT_US_URL } from "../../constenum";
+import { getCollection } from 'astro:content';
+
+const jobListing = await getCollection('jobListing');
+interface DepartmentObj {
+  name: string
+  description: string
+}
+const availableDepartments: DepartmentObj[] = [
+  {
+    name: "Software Engineering",
+    description: "Software Engineering here includes roles for Frontend Engineer, Backend Engineer, Full-stack Engineer, Software Developer, Programmer, and other roles related to the development and operation of IT (information technology) for a company",
+  },
+  {
+    name: "Sales/Marketing/BizDev",
+    description: "All sales, marketing, and business development-related roles that can be done online including SEO, Digital Marketing, Social Media, Video Editor, Content Creation, and other similar roles that help generate revenue for a company",
+  },
+]
+---
+
+<MainWebLayout title="Remote Job Listing">
+  <div class="bg-white py-24 sm:py-32">
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <div class="mx-auto max-w-2xl lg:mx-0">
+        <h1 class="text-base/7 font-semibold text-indigo-600">
+          Remote Job Listing
+        </h1>
+        <h2 class="mt-2 mb-4 text-3xl font-semibold tracking-tight text-gray-900 sm:text-5xl">
+          Find Remote Open Positions
+        </h2>
+        <p class="mt-2 text-pretty text-md font-medium text-gray-500 sm:text-lg/7">
+          Searching for work-from-home (WFH) employment opportunities?
+          Browse our remote job listings below which we update regularly.
+        </p>
+        <p class="mt-2 text-pretty text-base/7 text-gray-600">
+          We'll help so you can work from anywhere (WFA),
+          <a href="/offerings" class="underline">enjoy our offerings</a>,
+          <a href="/blog/how-to-reduce-your-cost-of-living-to-a-quarter-of-your-expenses" class="underline">have a low cost of living</a>
+          (7500 USD/year or lower), and
+          <a href="/about-us" class="underline">reach your financial goals faster</a>.
+        </p>
+        <p class="mt-2 text-pretty text-base/7 text-gray-600">
+          Get the latest career opportunities delivered to your
+          inbox—<a href="https://forms.gle/dndjoVqBK1KbpQBx7" class="underline" target="_blank">click here to subscribe!</a>
+          (This is different from our general newsletter, which you can subscribe to from the website footer.)
+        </p>
+        <p class="mt-2 text-pretty text-base/7 text-gray-600">
+          Need help hiring immediately? Want to promote your fully online, remote job posting? <a href={CONTACT_US_URL}class="underline">Contact us now.</a>
+        </p>
+      </div>
+      <div class="flex flex-wrap mt-4 gap-2 justify-center">
+        {
+          availableDepartments.map((department: DepartmentObj) => {
+            return <button
+              data-department={department.name}
+              class="department-tab-button items-center rounded-md px-2 py-1 text-xs font-medium ring-1 ring-inset bg-gray-50 text-gray-700 ring-gray-600/20"
+            >
+              {department.name}
+            </button>
+          })
+        }
+      </div>
+      {
+        availableDepartments.map((department: DepartmentObj) => {
+          return <p data-department={department.name} class="department-description text-center text-gray-500 mt-3 max-w-xl mx-auto text-sm hidden">
+            {department.description}
+          </p>
+        })
+      }
+      <div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
+        {jobListing.map((jobPosting) => (
+          <div
+            class="job-posting ${} relative flex items-center space-x-3 rounded-lg border border-gray-300 bg-white px-6 py-5 shadow-sm focus-within:ring-2 focus-within:ring-indigo-500 focus-within:ring-offset-2 hover:border-gray-400"
+            data-department={jobPosting.data.department}
+          >
+            <div class="shrink-0">
+              {/* <img
+                class="size-10 rounded-full"
+                src={jobPosting.data.employerImage || "https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80"}
+                alt={jobPosting.data.employerName}
+              /> */}
+            </div>
+            <div class="min-w-0 flex-1">
+              <a href={jobPosting.data.links[0].href} target="_blank" rel="nofollow" class="focus:outline-none">
+                <span class="absolute inset-0" aria-hidden="true"></span>
+                <p class="text-sm underline font-medium text-gray-900">
+                  {jobPosting.data.title}
+                </p>
+                <p class="truncate font-medium text-sm text-gray-500">
+                  {jobPosting.data.employerName}
+                </p>
+                <p class="truncate text-sm text-gray-500">
+                  {[
+                    jobPosting.data.pubDate.toLocaleDateString("en-US", {day: "numeric", month: "long", year: "numeric"}),
+                    jobPosting.data.locationOfOrigin
+                  ].filter(s => !!s).join(" — ")}
+                </p>
+                <p class="text-sm text-gray-500">
+                  <span class="text-green-500 font-semibold">Mandatory</span>
+                  and
+                  <span class="text-blue-500 font-semibold">Bonus</span>
+                  Qualifications:
+                </p>
+                <div class="flex flex-wrap">
+                  {
+                    jobPosting.data.mandatoryQualifications.map(qualification => (
+                      <span class="items-center rounded-md bg-green-50 px-2 py-1 text-xs font-medium text-green-700 ring-1 ring-inset ring-green-600/20">
+                        {qualification}
+                      </span>
+                    ))
+                  }
+                  {
+                    jobPosting.data.bonusQualifications.map(qualification => (
+                      <span class="items-center rounded-md bg-blue-50 px-2 py-1 text-xs font-medium text-blue-700 ring-1 ring-inset ring-blue-700/10">
+                        {qualification}
+                      </span>
+                    ))
+                  }
+                </div>
+              </a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+  <script>
+    // Find all buttons with the `department-tab-button` class on the page.
+    const buttons = document.querySelectorAll('button.department-tab-button');
+    // Handle clicks on each tab
+    const activeButtonClassAttrs = "bg-gray-700 text-white ring-gray-700/20 selected-department"
+    const inactiveButtonClassAttrs = "bg-gray-50 text-gray-700 ring-gray-600/20"
+    buttons.forEach((clickedButton) => {
+      clickedButton.addEventListener('click', () => {
+        const deselect = clickedButton.classList.contains("selected-department")
+        if (deselect) {
+          activeButtonClassAttrs
+            .split(" ")
+            .forEach(classAttr => {
+              clickedButton.classList.remove(classAttr)
+            })
+          inactiveButtonClassAttrs
+            .split(" ")
+            .forEach(classAttr => {
+              clickedButton.classList.add(classAttr)
+            })
+          document
+            .querySelectorAll('.job-posting')
+            .forEach(function(el){
+              el.classList.remove("hidden")
+            });
+          document
+            .querySelectorAll('.department-description')
+            .forEach(function(el){
+              el.classList.add("hidden")
+            });
+        } else {
+          buttons.forEach((button) => {
+            if(button.getAttribute("data-department") === clickedButton.getAttribute("data-department")){
+              inactiveButtonClassAttrs
+                .split(" ")
+                .forEach(classAttr => {
+                  button.classList.remove(classAttr)
+                })
+              activeButtonClassAttrs
+                .split(" ")
+                .forEach(classAttr => {
+                  button.classList.add(classAttr)
+                })
+            }else{
+              activeButtonClassAttrs
+                .split(" ")
+                .forEach(classAttr => {
+                  button.classList.remove(classAttr)
+                })
+              inactiveButtonClassAttrs
+                .split(" ")
+                .forEach(classAttr => {
+                  button.classList.add(classAttr)
+                })
+            }
+          })
+          document
+            .querySelectorAll('.job-posting')
+            .forEach(function(el){
+              if(el.getAttribute("data-department") === clickedButton.getAttribute("data-department")){
+                el.classList.remove("hidden")
+              }else{
+                el.classList.add("hidden")
+              }
+            });
+          document
+            .querySelectorAll('.department-description')
+            .forEach(function(el){
+              if(el.getAttribute("data-department") === clickedButton.getAttribute("data-department")){
+                el.classList.remove("hidden")
+              }else{
+                el.classList.add("hidden")
+              }
+            });
+        }
+      });
+    });
+  </script>
+</MainWebLayout>

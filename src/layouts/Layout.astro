@@ -1,0 +1,76 @@
+---
+import { SITE_TITLE, SITE_DESCRIPTION, SITE_IMAGE } from '../constenum';
+
+interface Props {
+	title?: string;
+	description?: string;
+	image?: string;
+}
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+
+const { title = SITE_TITLE, description = SITE_DESCRIPTION, image = SITE_IMAGE } = Astro.props;
+const prefixedDescription = `InitWFIndo (live well under 7500 USD/year) — ${description}`
+---
+
+<!doctype html>
+<html lang="en" class="h-full">
+	<head>
+		<!-- Google tag (gtag.js) -->
+		<script async src="https://www.googletagmanager.com/gtag/js?id=G-NKYPG27Y27"></script>
+		<script>
+			// @ts-nocheck
+			var host = window.location.hostname;
+			if(host !== "localhost" && !host.startsWith("internal")){
+				window.dataLayer = window.dataLayer || [];
+				function gtag(){dataLayer.push(arguments);}
+				gtag('js', new Date());
+	
+				gtag('config', 'G-NKYPG27Y27');
+			}
+		</script>
+
+		<!-- Global Metadata -->
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+
+		<!-- Font preloads -->
+		<!-- <link rel="preload" href="/fonts/atkinson-regular.woff" as="font" type="font/woff" crossorigin />
+		<link rel="preload" href="/fonts/atkinson-bold.woff" as="font" type="font/woff" crossorigin /> -->
+
+		<!-- Canonical URL -->
+		<link rel="canonical" href={canonicalURL} />
+
+		<!-- Primary Meta Tags -->
+		<title>{title}</title>
+		<meta name="title" content={title} />
+		<meta name="description" content={prefixedDescription} />
+
+		<!-- Open Graph / Facebook -->
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content={Astro.url} />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={prefixedDescription} />
+		<meta property="og:image" content={new URL(image, Astro.url)} />
+
+		<!-- Twitter -->
+		<meta property="twitter:card" content="summary_large_image" />
+		<meta property="twitter:url" content={Astro.url} />
+		<meta property="twitter:title" content={title} />
+		<meta property="twitter:description" content={prefixedDescription} />
+		<meta property="twitter:image" content={new URL(image, Astro.url)} />
+	</head>
+	<body class="h-full">
+		<slot />
+	</body>
+</html>
+
+<style>
+	html,
+	body {
+		margin: 0;
+		width: 100%;
+		height: 100%;
+	}
+</style>

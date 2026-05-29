@@ -1,0 +1,716 @@
+---
+import { CONTACT_US_URL } from '../constenum';
+
+// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
+// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+---
+
+<div class="bg-white dark:bg-gray-900">
+	<header class="absolute inset-x-0 top-0 z-50">
+		<nav
+			aria-label="Global"
+			class="mx-auto flex max-w-7xl items-center justify-between p-6 lg:px-8"
+		>
+			<div class="flex lg:flex-1">
+				<!-- <a href="#" class="-m-1.5 p-1.5">
+					<span class="sr-only">Your Company</span>
+					<img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=600" alt="" class="h-8 w-auto dark:hidden" />
+					<img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=500" alt="" class="hidden h-8 w-auto dark:block" />
+				</a> -->
+			</div>
+			<!-- <div class="flex lg:hidden">
+				<button
+					type="button"
+					class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-700 dark:text-gray-200"
+				>
+					<span class="sr-only">Open main menu</span>
+					<svg
+						viewBox="0 0 24 24"
+						fill="none"
+						stroke="currentColor"
+						stroke-width="1.5"
+						data-slot="icon"
+						aria-hidden="true"
+						class="size-6"
+					>
+						<path
+							d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+						/>
+					</svg>
+				</button>
+			</div> -->
+			<div class="hidden lg:flex lg:gap-x-12">
+				<a href="#detail" class="text-sm/6 font-semibold text-gray-900 dark:text-white">
+					Detail Kelas
+				</a>
+				<a href="#testimonial" class="text-sm/6 font-semibold text-gray-900 dark:text-white">
+					Testimonial
+				</a>
+				<a href="#pengajar" class="text-sm/6 font-semibold text-gray-900 dark:text-white">
+					Pengajar
+				</a>
+				<a href="#harga" class="text-sm/6 font-semibold text-gray-900 dark:text-white">Harga</a>
+			</div>
+			<div class="hidden lg:flex lg:flex-1 lg:justify-end">
+				<a
+					href={CONTACT_US_URL}
+					target="_blank"
+					class="text-sm/6 font-semibold text-gray-900 dark:text-white"
+				>
+					Kontak Kami
+				</a>
+			</div>
+		</nav>
+		<el-dialog>
+			<dialog id="mobile-menu" class="m-0 p-0 backdrop:bg-transparent lg:hidden">
+				<div tabindex="0" class="fixed inset-0 focus:outline focus:outline-0">
+					<el-dialog-panel class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10 dark:bg-gray-900 dark:sm:ring-gray-100/10">
+						<div class="flex items-center justify-between">
+							<a href="#" class="-m-1.5 p-1.5">
+								<span class="sr-only">Your Company</span>
+								<img
+									src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=600"
+									alt=""
+									class="h-8 w-auto dark:hidden"
+								/>
+								<img
+									src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=500"
+									alt=""
+									class="hidden h-8 w-auto dark:block"
+								/>
+							</a>
+							<button
+								type="button"
+								class="-m-2.5 rounded-md p-2.5 text-gray-700 dark:text-gray-200"
+							>
+								<span class="sr-only">Close menu</span>
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.5"
+									data-slot="icon"
+									aria-hidden="true"
+									class="size-6"
+								>
+									<path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+								</svg>
+							</button>
+						</div>
+						<div class="mt-6 flow-root">
+							<div class="-my-6 divide-y divide-gray-500/10 dark:divide-white/10">
+								<div class="space-y-2 py-6">
+									<a
+										href="#"
+										class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5"
+									>
+										Product
+									</a>
+									<a
+										href="#"
+										class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5"
+									>
+										Features
+									</a>
+									<a
+										href="#"
+										class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5"
+									>
+										Marketplace
+									</a>
+									<a
+										href="#"
+										class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5"
+									>
+										Company
+									</a>
+								</div>
+								<div class="py-6">
+									<a
+										href="#"
+										class="-mx-3 block rounded-lg px-3 py-2.5 text-base/7 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5"
+									>
+										Log in
+									</a>
+								</div>
+							</div>
+						</div>
+					</el-dialog-panel>
+				</div>
+			</dialog>
+		</el-dialog>
+	</header>
+	<main>
+		<div class="relative isolate">
+			<svg
+				aria-hidden="true"
+				class="absolute inset-x-0 top-0 -z-10 h-[64rem] w-full stroke-gray-200 [mask-image:radial-gradient(32rem_32rem_at_center,white,transparent)] dark:stroke-white/10"
+			>
+				<defs>
+					<pattern
+						id="1f932ae7-37de-4c0a-a8b0-a6e3b4d44b84"
+						width="200"
+						height="200"
+						x="50%"
+						y="-1"
+						patternUnits="userSpaceOnUse"
+					>
+						<path d="M.5 200V.5H200" fill="none" />
+					</pattern>
+				</defs>
+				<svg x="50%" y="-1" class="overflow-visible fill-gray-50 dark:fill-gray-800">
+					<path
+						d="M-200 0h201v201h-201Z M600 0h201v201h-201Z M-400 600h201v201h-201Z M200 800h201v201h-201Z"
+						stroke-width="0"
+					/>
+				</svg>
+				<rect
+					width="100%"
+					height="100%"
+					fill="url(#1f932ae7-37de-4c0a-a8b0-a6e3b4d44b84)"
+					stroke-width="0"
+				/>
+			</svg>
+			<div
+				aria-hidden="true"
+				class="absolute left-1/2 right-0 top-0 -z-10 -ml-24 transform-gpu overflow-hidden blur-3xl lg:ml-24 xl:ml-48"
+			>
+				<div
+					style="clip-path: polygon(63.1% 29.5%, 100% 17.1%, 76.6% 3%, 48.4% 0%, 44.6% 4.7%, 54.5% 25.3%, 59.8% 49%, 55.2% 57.8%, 44.4% 57.2%, 27.8% 47.9%, 35.1% 81.5%, 0% 97.7%, 39.2% 100%, 35.2% 81.4%, 97.2% 52.8%, 63.1% 29.5%)"
+					class="aspect-[801/1036] w-[50.0625rem] bg-gradient-to-tr from-[#ff80b5] to-[#9089fc] opacity-30"
+				>
+				</div>
+			</div>
+			<div class="overflow-hidden">
+				<div class="mx-auto max-w-7xl px-6 pb-32 pt-36 sm:pt-60 lg:px-8 lg:pt-32">
+					<div class="mx-auto max-w-2xl gap-x-14 lg:mx-0 lg:flex lg:max-w-none lg:items-center">
+						<div class="relative w-full lg:max-w-xl lg:shrink-0 xl:max-w-2xl">
+							<h1 class="text-pretty text-5xl font-semibold tracking-tight text-gray-900 sm:text-6xl dark:text-white">
+								Mau bisa bicara Bahasa Inggris? Cukup belajar 3 bulan!
+							</h1>
+							<p class="mt-8 text-pretty text-lg font-medium text-gray-600 sm:max-w-md sm:text-xl/8 lg:max-w-none dark:text-gray-300">
+								Ingin belajar Bahasa Inggris tapi waktu dan dana terbatas? Perlu bicara Bahasa Inggris untuk kerja, usaha, kuliah, bikin konten, atau tujuan lainnya?
+							</p>
+							<div class="mt-10 flex items-center gap-x-6">
+								<a
+									href="#detail"
+									class="rounded-md bg-indigo-600 px-3.5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:bg-indigo-500 dark:hover:bg-indigo-400 dark:focus-visible:outline-indigo-500"
+								>
+									Yuk, kita bikin gampang!
+								</a>
+								<a
+									href={CONTACT_US_URL}
+									target="_blank"
+									class="text-sm/6 font-semibold text-gray-900 dark:text-white"
+								>
+									Kontak Kami
+								</a>
+							</div>
+						</div>
+						<div class="mt-14 flex justify-end gap-8 sm:-mt-44 sm:justify-start sm:pl-20 lg:mt-0 lg:pl-0">
+							<div class="ml-auto w-44 flex-none space-y-8 pt-32 sm:ml-0 sm:pt-80 lg:order-last lg:pt-36 xl:order-none xl:pt-80">
+								<div class="relative">
+									<img
+										src="https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&h=528&q=80"
+										alt="bekerja di luar negeri"
+										class="aspect-[2/3] w-full rounded-xl bg-gray-900/5 object-cover shadow-lg dark:bg-gray-700/5"
+									/>
+									<div class="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-inset ring-gray-900/10 dark:ring-white/10">
+									</div>
+								</div>
+							</div>
+							<div class="mr-auto w-44 flex-none space-y-8 sm:mr-0 sm:pt-52 lg:pt-36">
+								<div class="relative">
+									<img
+										src="https://sekitarkau-public-prod.s3.ap-southeast-1.amazonaws.com/static/expressway-english-course/live-streamer.webp"
+										alt="live stream"
+										class="aspect-[2/3] w-full rounded-xl bg-gray-900/5 object-cover shadow-lg dark:bg-gray-700/5"
+									/>
+									<div class="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-inset ring-gray-900/10 dark:ring-white/10">
+									</div>
+								</div>
+								<div class="relative">
+									<img
+										src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&crop=focalpoint&fp-x=.4&w=396&h=528&q=80"
+										alt="bekerja di luar negeri"
+										class="aspect-[2/3] w-full rounded-xl bg-gray-900/5 object-cover shadow-lg dark:bg-gray-700/5"
+									/>
+									<div class="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-inset ring-gray-900/10 dark:ring-white/10">
+									</div>
+								</div>
+							</div>
+							<div class="w-44 flex-none space-y-8 pt-32 sm:pt-0">
+								<div class="relative">
+									<img
+										src="https://sekitarkau-public-prod.s3.ap-southeast-1.amazonaws.com/static/expressway-english-course/helen-and-husband.jpg"
+										alt="berbicara dengan orang lain"
+										class="aspect-[2/3] w-full rounded-xl bg-gray-900/5 object-cover shadow-lg dark:bg-gray-700/5"
+									/>
+									<div class="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-inset ring-gray-900/10 dark:ring-white/10">
+									</div>
+								</div>
+								<div class="relative">
+									<img
+										src="https://sekitarkau-public-prod.s3.ap-southeast-1.amazonaws.com/static/expressway-english-course/student-abroad.jpg"
+										alt="belajar di luar negeri"
+										class="aspect-[2/3] w-full rounded-xl bg-gray-900/5 object-cover shadow-lg dark:bg-gray-700/5"
+									/>
+									<div class="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-inset ring-gray-900/10 dark:ring-white/10">
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</main>
+</div>
+
+<div id="detail" class="bg-white py-24 sm:py-32 dark:bg-gray-900">
+	<div class="mx-auto max-w-7xl px-6 lg:px-8">
+		<div class="mx-auto max-w-2xl lg:mx-0">
+			<h2 class="text-pretty text-4xl font-semibold tracking-tight text-gray-900 sm:text-5xl dark:text-white">
+				Mengapa belajar di EEC (Expressway English Course)?
+			</h2>
+			<p class="mt-6 text-lg/8 text-gray-700 dark:text-gray-300">
+				Apa yang membedakan dengan les di tempat lain? Kelas-nya seperti apa? Apa saja yang akan kamu dapatkan?
+			</p>
+		</div>
+		<dl class="mx-auto mt-16 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 text-base/7 sm:grid-cols-2 lg:mx-0 lg:max-w-none lg:grid-cols-3">
+			<div>
+				<dt class="font-semibold text-gray-900 dark:text-white">Praktis tanpa banyak teori</dt>
+				<dd class="mt-1 text-gray-600 dark:text-gray-400">
+					Tidak perlu menghafal banyak istilah bahasa. Kita fokus ke tujuan kamu saja (kerja, kuliah, bikin konten, dll.)
+				</dd>
+			</div>
+			<div>
+				<dt class="font-semibold text-gray-900 dark:text-white">
+					Tetap relevan dari 1985 hingga saat ini
+				</dt>
+				<dd class="mt-1 text-gray-600 dark:text-gray-400">
+					Founder dengan pengalaman mengajar lebih dari 40 tahun dan pengajar-pengajar yang update dengan perkembangan zaman. EEC telah mencetak ratusan murid yang kini bisa berbicara Bahasa Inggris.
+				</dd>
+			</div>
+			<div>
+				<dt class="font-semibold text-gray-900 dark:text-white">
+					Ada 3 level sesuai kemampuanmu sekarang
+				</dt>
+				<dd class="mt-1 text-gray-600 dark:text-gray-400">
+					Ada level elementary (dasar) untuk yang baru mulai dan bisa masuk tanpa tes. Ada level pre-intermediate dan intermediate yang perlu tes terlebih dahulu untuk bisa masuk.
+				</dd>
+			</div>
+			<div>
+				<dt class="font-semibold text-gray-900 dark:text-white">
+					Beli 1 paket, dapat 3 bulan, dan bisa <span class="underline">GRATIS</span> ulang
+				</dt>
+				<dd class="mt-1 text-gray-600 dark:text-gray-400">
+					Per minggu dapat dua sesi kelas masing-masing 1 jam (bisa dibuat satu sesi 2 jam per minggu). Khusus untuk <strong class="underline">level elementary</strong>, bisa dapat gratis ulang 3 bulan jika belum percaya diri.
+				</dd>
+			</div>
+			<div>
+				<dt class="font-semibold text-gray-900 dark:text-white">
+					Bisa belajar online, dari mana saja, dan kapan saja
+				</dt>
+				<dd class="mt-1 text-gray-600 dark:text-gray-400">
+					Belajar dapat dilakukan melalui internet. Kami akan cari guru yang bisa mengajar kamu di waktu yang kamu bisa.
+				</dd>
+			</div>
+			<div>
+				<dt class="font-semibold text-gray-900 dark:text-white">
+					Bisa tatap muka di daerah Bogor
+				</dt>
+				<dd class="mt-1 text-gray-600 dark:text-gray-400">
+					Jika ingin offline (tatap muka), kami menyediakan tempat di Jl. Kantor Batu no. 19, Paledang, Kota Bogor. <strong>Atau bisa kontak kami jika perlu di tempat lain</strong>.
+				</dd>
+			</div>
+		</dl>
+	</div>
+</div>
+
+<div id="testimonial" class="relative isolate bg-white pb-32 pt-24 sm:pt-32 dark:bg-gray-900">
+	<div
+		aria-hidden="true"
+		class="absolute inset-x-0 top-1/2 -z-10 -translate-y-1/2 transform-gpu overflow-hidden opacity-30 blur-3xl"
+	>
+		<div
+			style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"
+			class="ml-[max(50%,38rem)] aspect-[1313/771] w-[82.0625rem] bg-gradient-to-tr from-[#ff80b5] to-[#9089fc]"
+		>
+		</div>
+	</div>
+	<div
+		aria-hidden="true"
+		class="absolute inset-x-0 top-0 -z-10 flex transform-gpu overflow-hidden pt-32 opacity-25 blur-3xl sm:pt-40 xl:justify-end"
+	>
+		<div
+			style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"
+			class="ml-[-22rem] aspect-[1313/771] w-[82.0625rem] flex-none origin-top-right rotate-[30deg] bg-gradient-to-tr from-[#ff80b5] to-[#9089fc] xl:ml-0 xl:mr-[calc(50%-12rem)]"
+		>
+		</div>
+	</div>
+	<div class="mx-auto max-w-7xl px-6 lg:px-8">
+		<div class="mx-auto max-w-2xl text-center">
+			<h2 class="text-base/7 font-semibold text-indigo-600 dark:text-indigo-400">Testimonial</h2>
+			<p class="mt-2 text-balance text-4xl font-semibold tracking-tight text-gray-900 sm:text-5xl dark:text-white">
+				Ratusan murid dapat berbicara Bahasa Inggris. Kamu juga bisa!
+			</p>
+		</div>
+		<div class="mx-auto mt-16 grid max-w-2xl grid-cols-1 grid-rows-1 gap-8 text-sm/6 text-gray-900 sm:mt-20 sm:grid-cols-2 xl:mx-0 xl:max-w-none xl:grid-flow-col xl:grid-cols-4 dark:text-gray-100">
+			<figure class="rounded-2xl bg-white shadow-lg ring-1 ring-gray-900/5 sm:col-span-2 xl:col-start-2 xl:row-end-1 dark:bg-gray-800/75 dark:shadow-none dark:ring-white/10">
+				<img
+					src="https://sekitarkau-public-prod.s3.ap-southeast-1.amazonaws.com/static/expressway-english-course/murid-murid-eec.jpg"
+					alt="Murid-murid EEC"
+					class="rounded-t-md"
+				/>
+				<figcaption class="flex flex-wrap items-center gap-x-4 gap-y-4 border-t border-gray-900/10 px-6 py-4 sm:flex-nowrap dark:border-white/10">
+					<div class="font-semibold text-gray-900 dark:text-white">Murid-murid EEC</div>
+				</figcaption>
+			</figure>
+			<div class="space-y-8 xl:contents xl:space-y-0">
+				<div class="space-y-8 xl:row-span-2">
+					<figure class="rounded-2xl bg-white p-6 shadow-lg ring-1 ring-gray-900/5 dark:bg-gray-800/75 dark:shadow-none dark:ring-white/10">
+						<img
+							src="https://sekitarkau-public-prod.s3.ap-southeast-1.amazonaws.com/static/expressway-english-course/mengajar-guru-guru.jpg"
+							alt="Mengajar guru-guru sekolah"
+							class="rounded-md"
+						/>
+						<p class="font-semibold text-gray-900 dark:text-white mt-2">
+							Mengajar guru-guru sekolah
+						</p>
+					</figure>
+					<figure class="rounded-2xl bg-white p-6 shadow-lg ring-1 ring-gray-900/5 dark:bg-gray-800/75 dark:shadow-none dark:ring-white/10">
+						<img
+							src="https://sekitarkau-public-prod.s3.ap-southeast-1.amazonaws.com/static/expressway-english-course/henry-and-rita-testimonial.jpeg"
+							alt="Henry and Rita Testimonial"
+							class="rounded-md mb-2"
+						/>
+						<blockquote class="text-gray-900 dark:text-white">
+							<p>
+								"Sebelum pindah ke Australia, saya (Henry) dan istri (Rita) ikut kelas di EEC. Kami belajar percakapan sehari-hari selama beberapa bulan.
+								Pelajarannya sederhana, mudah dipahami, dan siap pakai sehingga kami tidak sulit berkomunikasi setelah pindah ke Perth.
+								Kami sangat merekomendasikan EEC bagi semua yang ingin belajar Bahasa Inggris. Anda tidak akan menyesal." - Henry
+							</p>
+						</blockquote>
+					</figure>
+				</div>
+				<div class="space-y-8 xl:row-start-1">
+					<figure class="rounded-2xl bg-white p-6 shadow-lg ring-1 ring-gray-900/5 dark:bg-gray-800/75 dark:shadow-none dark:ring-white/10">
+						<img
+							src="https://sekitarkau-public-prod.s3.ap-southeast-1.amazonaws.com/static/expressway-english-course/chaidir-testimonial.jpeg"
+							alt="Chaidir Testimonial"
+							class="rounded-md mb-2"
+						/>
+						<blockquote class="text-gray-900 dark:text-white">
+							<p>
+								"Saya bersama teman-teman di Bogor (Pak Budi, Bu Diah, Mas Adam, dll.) belajar banyak di EEC tahun 2001.
+								Gurunya menyederhanakan grammar yg selama ini sulit kami pahami.
+								Biayanya terjangkau tapi impact-nya beyond expectations. EEC Amazing!" - Chaidir (Wiraswasta)
+							</p>
+						</blockquote>
+					</figure>
+				</div>
+			</div>
+			<div class="space-y-8 xl:contents xl:space-y-0">
+				<div class="space-y-8 xl:row-start-1">
+					<figure class="rounded-2xl bg-white p-6 shadow-lg ring-1 ring-gray-900/5 dark:bg-gray-800/75 dark:shadow-none dark:ring-white/10">
+						<img
+							src="https://sekitarkau-public-prod.s3.ap-southeast-1.amazonaws.com/static/expressway-english-course/justine-testimonial.jpeg"
+							alt="Justine Testimonial"
+							class="rounded-md mb-2"
+						/>
+						<blockquote class="text-gray-900 dark:text-white">
+							<p>
+								"Guru-gurunya sabar, baik, dan menyesuaikan ke murid.
+								EEC tahu cara gampang bikin bisa bicara Inggris tanpa buang waktu.
+								Rekomen banget EEC." - Justine C. (Mahasiswa)
+							</p>
+						</blockquote>
+					</figure>
+				</div>
+				<div class="space-y-8 xl:row-span-2">
+					<figure class="rounded-2xl bg-white p-6 shadow-lg ring-1 ring-gray-900/5 dark:bg-gray-800/75 dark:shadow-none dark:ring-white/10">
+						<img
+							src="https://sekitarkau-public-prod.s3.ap-southeast-1.amazonaws.com/static/expressway-english-course/kelas-tatap-muka-eec.jpg"
+							alt="Kelas tatap muka EEC"
+							class="rounded-md"
+						/>
+						<figcaption class="mt-6 flex items-center gap-x-4">
+							<div class="font-semibold text-gray-900 dark:text-white">Kelas tatap muka EEC</div>
+						</figcaption>
+					</figure>
+					<figure class="rounded-2xl bg-white p-6 shadow-lg ring-1 ring-gray-900/5 dark:bg-gray-800/75 dark:shadow-none dark:ring-white/10">
+						<img
+							src="https://sekitarkau-public-prod.s3.ap-southeast-1.amazonaws.com/static/expressway-english-course/desideria-testimonial.jpeg"
+							alt="Desideria Testimonial"
+							class="rounded-md mb-2"
+						/>
+						<blockquote class="text-gray-900 dark:text-white">
+							<p>
+								"Sebagai dokter gigi, terkadang saya perlu melayani pasien asing yang hanya bisa berbahasa Inggris.
+								Saya bersyukur sudah ikut kelas EEC sehingga dapat berkomunikasi dengan pasien asing mengenai keluhan mereka dan penanganan yang saya lakukan.
+								Terima kasih EEC!" - Drg. Desideria S.
+							</p>
+						</blockquote>
+					</figure>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div id="pengajar" class="bg-white py-24 md:py-32 dark:bg-gray-900">
+	<div class="mx-auto grid max-w-7xl grid-cols-1 gap-20 px-6 lg:px-8 xl:grid-cols-5">
+		<div class="max-w-2xl xl:col-span-2">
+			<h2 class="text-pretty text-4xl font-semibold tracking-tight text-gray-900 sm:text-5xl dark:text-white">
+				Pengajar kami
+			</h2>
+			<p class="mt-6 text-lg/8 text-gray-600 dark:text-gray-400">
+				Berpengalaman tapi tidak ketinggalan zaman. Pengajar kami akan membantu kamu bisa bicara Bahasa Inggris
+			</p>
+		</div>
+		<ul role="list" class="divide-y divide-gray-200 xl:col-span-3 dark:divide-gray-800">
+			<li class="flex flex-col gap-10 py-12 first:pt-0 last:pb-0 sm:flex-row">
+				<img
+					src="https://sekitarkau-public-prod.s3.ap-southeast-1.amazonaws.com/static/expressway-english-course/helen-profile-pic.jpg"
+					alt="Helen Herliana O'Reilly Photo"
+					class="aspect-[4/5] w-52 flex-none rounded-2xl object-cover outline outline-1 -outline-offset-1 outline-black/5 dark:outline-white/10"
+				/>
+				<div class="max-w-xl flex-auto">
+					<h3 class="text-lg/8 font-semibold tracking-tight text-gray-900 dark:text-white">
+						Helen Herliana O'Reilly
+					</h3>
+					<p class="text-base/7 text-gray-600 dark:text-gray-400">Founder dan Pengajar</p>
+					<p class="mt-6 text-base/7 text-gray-600 dark:text-gray-400">
+						Lulusan Universitas Kristen Maranatha Bandung, jurusan fakultas Sastra Inggris. Ia telah mengajar bahasa Inggris selama lebih dari 40 tahun. Menikah dengan orang America, ia sangat fasih berbahasa Inggris. Dia sangat suka mengajar dan berharap bisa bekerja dengan anda semua.
+						<br />
+						<br />
+						Graduated from Maranatha Christian University, Bandung, majoring in English Literature. She has been teaching English for 40+ years. Married to an American, she is very fluent in English. She loves teaching and looks forward to working with you all.
+					</p>
+				</div>
+			</li>
+			<li class="flex flex-col gap-10 py-12 first:pt-0 last:pb-0 sm:flex-row">
+				<img
+					src="https://sekitarkau-public-prod.s3.ap-southeast-1.amazonaws.com/static/expressway-english-course/pram-profile-pic.jpg"
+					alt=""
+					class="aspect-[4/5] w-52 flex-none rounded-2xl object-cover outline outline-1 -outline-offset-1 outline-black/5 dark:outline-white/10"
+				/>
+				<div class="max-w-xl flex-auto">
+					<h3 class="text-lg/8 font-semibold tracking-tight text-gray-900 dark:text-white">
+						Pramana Sulaksana Wirawan (Pram)
+					</h3>
+					<p class="text-base/7 text-gray-600 dark:text-gray-400">Pengajar</p>
+					<p class="mt-6 text-base/7 text-gray-600 dark:text-gray-400">
+						Telah belajar bahasa Inggris dari 4 SD hingga lulus SMA dari Bu Helen.
+						Lulus dari Griffith University, Brisbane, Australia, dengan gelar Sarjana Psikologi. Pernah tinggal di Australia selama 6 tahun.
+						Ia bersedia mengajar dan berbagi banyak keterampilan dan pengalamannya dalam berbahasa Inggris dengan kamu.
+						<br />
+						<br /> Studied English for over 15 years with Ms. Helen.
+						Graduated from Griffith University, Brisbane, Australia, with a Bachelor of Psychology. He lived in Australia for six years. He is willing to teach and share his extensive English language skills and experiences with you.
+					</p>
+				</div>
+			</li>
+		</ul>
+	</div>
+</div>
+
+<div id="harga" class="relative isolate bg-white px-6 py-24 sm:py-32 lg:px-8 dark:bg-gray-900">
+	<div
+		aria-hidden="true"
+		class="absolute inset-x-0 -top-3 -z-10 transform-gpu overflow-hidden px-36 blur-3xl"
+	>
+		<div
+			style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"
+			class="mx-auto aspect-[1155/678] w-[72.1875rem] bg-gradient-to-tr from-[#ff80b5] to-[#9089fc] opacity-30 dark:opacity-20"
+		>
+		</div>
+	</div>
+	<div class="mx-auto max-w-4xl text-center">
+		<h2 class="text-base/7 font-semibold text-indigo-600 dark:text-indigo-400">
+			Harga Paket (3 Bulan)
+		</h2>
+		<p class="mt-2 text-balance text-5xl font-semibold tracking-tight text-gray-900 sm:text-6xl dark:text-white">
+			Sangat terjangkau
+		</p>
+	</div>
+	<p class="mx-auto mt-6 max-w-2xl text-pretty text-center text-lg font-medium text-gray-600 sm:text-xl/8 dark:text-gray-400">
+		Kelas baru dibuka setiap bulan. Harga di bawah berlaku untuk semua level. Level elementary bisa masuk tanpa tes dan bisa GRATIS ulang SEKALI jika belum percaya diri.
+	</p>
+	<div class="mx-auto mt-16 grid max-w-lg grid-cols-1 items-center gap-y-6 sm:mt-20 sm:gap-y-0 lg:max-w-4xl lg:grid-cols-2">
+		<div class="rounded-3xl bg-white/60 p-8 ring-1 ring-gray-900/10 sm:mx-8 sm:p-10 lg:mx-0 dark:bg-white/[0.025] dark:ring-white/10">
+			<h3 id="tier-hobby" class="text-base/7 font-semibold text-indigo-600 dark:text-indigo-400">
+				Harga Normal
+			</h3>
+			<p class="mt-4 flex items-baseline gap-x-2">
+				<span class="text-5xl font-semibold tracking-tight text-gray-900 dark:text-white">
+					2,1 Juta Rupiah
+				</span>
+				<span class="text-base text-gray-500 dark:text-gray-400">/paket</span>
+			</p>
+			<p class="mt-6 text-base/7 text-gray-600 dark:text-gray-300">
+				Belajar bersama murid-murid lainnya (maksimal 6 murid per kelas). <br />
+				Kontak kami untuk harga kelas private/sendiri.
+			</p>
+			<ul role="list" class="mt-8 space-y-3 text-sm/6 text-gray-600 sm:mt-10 dark:text-gray-300">
+				<li class="flex gap-x-3">
+					<svg
+						viewBox="0 0 20 20"
+						fill="currentColor"
+						data-slot="icon"
+						aria-hidden="true"
+						class="h-6 w-5 flex-none text-indigo-600 dark:text-indigo-400"
+					>
+						<path
+							d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z"
+							clip-rule="evenodd"
+							fill-rule="evenodd"
+						/>
+					</svg>
+					Total 24 jam sesi untuk 3 bulan: 4 minggu per bulan, 2 sesi per minggu, 1 jam per sesi (bisa dibuat 1 sesi langsung 2 jam per minggu).
+				</li>
+				<li class="flex gap-x-3">
+					<svg
+						viewBox="0 0 20 20"
+						fill="currentColor"
+						data-slot="icon"
+						aria-hidden="true"
+						class="h-6 w-5 flex-none text-indigo-600 dark:text-indigo-400"
+					>
+						<path
+							d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z"
+							clip-rule="evenodd"
+							fill-rule="evenodd"
+						/>
+					</svg>
+					Materi yang sudah diracik puluhan tahun agar kamu cepat belajar.
+				</li>
+				<li class="flex gap-x-3">
+					<svg
+						viewBox="0 0 20 20"
+						fill="currentColor"
+						data-slot="icon"
+						aria-hidden="true"
+						class="h-6 w-5 flex-none text-indigo-600 dark:text-indigo-400"
+					>
+						<path
+							d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z"
+							clip-rule="evenodd"
+							fill-rule="evenodd"
+						/>
+					</svg>
+					Masukkan langsung setiap sesi untuk memastikan kamu berbicara Bahasa Inggris dengan benar.
+				</li>
+				<li class="flex gap-x-3">
+					<svg
+						viewBox="0 0 20 20"
+						fill="currentColor"
+						data-slot="icon"
+						aria-hidden="true"
+						class="h-6 w-5 flex-none text-indigo-600 dark:text-indigo-400"
+					>
+						<path
+							d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z"
+							clip-rule="evenodd"
+							fill-rule="evenodd"
+						/>
+					</svg>
+					Tugas rumah yang akan diperiksa pengajar kami untuk menambah kecepatan kamu belajar.
+				</li>
+				<li class="flex gap-x-3">
+					<svg
+						viewBox="0 0 20 20"
+						fill="currentColor"
+						data-slot="icon"
+						aria-hidden="true"
+						class="h-6 w-5 flex-none text-indigo-600 dark:text-indigo-400"
+					>
+						<path
+							d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z"
+							clip-rule="evenodd"
+							fill-rule="evenodd"
+						/>
+					</svg>
+					Berbagi pengalaman, alat/aplikasi yang bisa kamu pakai, dan pengetahuan lainnya dengan guru dan murid lainnya.
+				</li>
+			</ul>
+			<a
+				href={CONTACT_US_URL}
+				target="_blank"
+				aria-describedby="tier-hobby"
+				class="mt-8 block rounded-md px-3.5 py-2.5 text-center text-sm font-semibold text-indigo-600 ring-1 ring-inset ring-indigo-200 hover:ring-indigo-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 sm:mt-10 dark:bg-white/10 dark:text-white dark:ring-white/5 dark:hover:bg-white/20 dark:hover:ring-white/5 dark:focus-visible:outline-white/75"
+			>
+				Daftar Sekarang
+			</a>
+		</div>
+		<div class="relative rounded-3xl bg-gray-900 p-8 shadow-2xl ring-1 ring-gray-900/10 sm:p-10 dark:bg-gray-800 dark:shadow-none dark:ring-white/10">
+			<h3 id="tier-enterprise" class="text-base/7 font-semibold text-indigo-400">Bawa Teman</h3>
+			<p class="mt-4 flex items-baseline gap-x-2">
+				<span class="text-5xl font-semibold tracking-tight text-white">1,8 Juta Rupiah</span>
+				<span class="text-base text-gray-400">/paket</span>
+			</p>
+			<p class="mt-6 text-base/7 text-gray-300">
+				Ajak temanmu dan dapatkan harga spesial untuk kamu dan semua teman yang kamu ajak!
+			</p>
+			<ul role="list" class="mt-8 space-y-3 text-sm/6 text-gray-300 sm:mt-10">
+				<li class="flex gap-x-3">
+					<svg
+						viewBox="0 0 20 20"
+						fill="currentColor"
+						data-slot="icon"
+						aria-hidden="true"
+						class="h-6 w-5 flex-none text-indigo-400"
+					>
+						<path
+							d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z"
+							clip-rule="evenodd"
+							fill-rule="evenodd"
+						/>
+					</svg>
+					Semua yang kamu dapatkan dengan harga normal paket.
+				</li>
+				<li class="flex gap-x-3">
+					<svg
+						viewBox="0 0 20 20"
+						fill="currentColor"
+						data-slot="icon"
+						aria-hidden="true"
+						class="h-6 w-5 flex-none text-indigo-400"
+					>
+						<path
+							d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z"
+							clip-rule="evenodd"
+							fill-rule="evenodd"
+						/>
+					</svg>
+					Lebih murah untuk kamu dan semua teman yang kamu ajak.
+				</li>
+				<li class="flex gap-x-3">
+					<svg
+						viewBox="0 0 20 20"
+						fill="currentColor"
+						data-slot="icon"
+						aria-hidden="true"
+						class="h-6 w-5 flex-none text-indigo-400"
+					>
+						<path
+							d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z"
+							clip-rule="evenodd"
+							fill-rule="evenodd"
+						/>
+					</svg>
+					Lebih rame, lebih seru, lebih asik karena bisa belajar bersama orang-orang yang kamu sudah kenal baik.
+				</li>
+			</ul>
+			<a
+				href={CONTACT_US_URL}
+				target="_blank"
+				aria-describedby="tier-enterprise"
+				class="mt-8 block rounded-md bg-indigo-500 px-3.5 py-2.5 text-center text-sm font-semibold text-white shadow-sm hover:bg-indigo-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 sm:mt-10 dark:shadow-none"
+			>
+				Daftar Sekarang
+			</a>
+		</div>
+	</div>
+</div>

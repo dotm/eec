@@ -1,0 +1,61 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import FormattedDate from '../components/FormattedDate.astro';
+import MainWebLayout from './MainWebLayout.astro';
+
+type Props = CollectionEntry<'blog'>['data'];
+
+const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
+---
+<MainWebLayout title={title} description={description} image={heroImage}>
+	<main class="w-full">
+		<article class="w-full">
+			<div class="hero-image w-full">
+				{heroImage && <img class="mx-auto" width={1020} height={510} src={heroImage} alt="" />}
+			</div>
+			<div class="prose lg:prose-xl mx-auto">
+				<div class="title">
+					<div class="mt-3">
+						<FormattedDate date={pubDate} />
+						—
+						<button id="copy-share-link" class="mt-1 whitespace-pre-line text-gray-500">
+							<span class="underline">Click here to share this post</span>
+						</button>
+						{
+							updatedDate && (
+								<div class="last-updated-on">
+									Last updated on <FormattedDate date={updatedDate} />
+								</div>
+							)
+						}
+					</div>
+					<h1 class="mb-8">{title}</h1>
+				</div>
+				<slot />
+			</div>
+		</article>
+	</main>
+	<script>
+		document.getElementById("copy-share-link")?.addEventListener("click", async () => {
+			try {
+				// Get the current URL without query parameters
+				let url = new URL(window.location.href);
+				url.search = ""; // Remove existing query parameters
+	
+				// Append UTM parameters
+				let shareUrl = `${url.href}?utm_source=user&utm_medium=organic_share&utm_campaign=blog_post`;
+	
+				// Construct the message
+				let message = `Hey! Check this out\n${shareUrl}`;
+	
+				// Copy to clipboard
+				await navigator.clipboard.writeText(message);
+	
+				// Show an alert confirmation
+				alert("Link copied. You can paste it and send it to others. Thank you for sharing!");
+			} catch (error) {
+				console.error("Failed to copy:", error);
+			}
+		});
+	</script>
+</MainWebLayout>

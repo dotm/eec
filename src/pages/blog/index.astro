@@ -1,0 +1,47 @@
+---
+import { getCollection } from 'astro:content';
+import type { CollectionEntry } from 'astro:content';
+import FormattedDate from '../../components/FormattedDate.astro';
+import MainWebLayout from '../../layouts/MainWebLayout.astro';
+
+const posts = (await getCollection('blog')).sort(
+	(a: CollectionEntry<'blog'>, b: CollectionEntry<'blog'>) => new Date(b.data.pubDate).getTime() - new Date(a.data.pubDate).getTime(),
+);
+
+const title = "Welcome to our blog"
+const description = "Discover More, Stress Less"
+---
+
+<MainWebLayout title={title} description={description}>
+	<div class="bg-white py-8 sm:py-18">
+		<div class="mx-auto max-w-7xl px-6 lg:px-8">
+			<div class="mx-auto max-w-2xl text-center">
+				<h2 class="text-balance text-4xl font-semibold tracking-tight text-gray-900 sm:text-5xl">{title}</h2>
+				<p class="mt-2 text-lg/8 text-gray-600">{description}</p>
+			</div>
+			<div class="mx-auto mt-16 grid max-w-2xl grid-cols-1 gap-x-6 gap-y-8 lg:mx-0 lg:max-w-none lg:grid-cols-2">
+				{
+					posts.map((post) => (
+						<a href={`/blog/${post.id}/`}>
+							<article class="flex flex-col items-start justify-between max-w-xl gap-2">
+								<div class="mt-8 flex items-center gap-x-4 text-xs">
+									<FormattedDate date={post.data.pubDate} />
+									{/* <a href="#" class="relative z-10 rounded-full bg-gray-50 px-3 py-1.5 font-medium text-gray-600 hover:bg-gray-100">Marketing</a> */}
+								</div>
+								<div class="group relative">
+									<h3 class="text-lg/6 font-semibold text-gray-900">
+										<span class="absolute inset-0"></span>
+										{post.data.title}
+									</h3>
+								</div>
+								<img src={post.data.heroImage} alt="" class="aspect-video w-full rounded-2xl bg-gray-100 object-cover sm:aspect-[2/1] lg:aspect-[3/2]">
+								<p class="line-clamp-3 text-sm/6 text-gray-600">{post.data.description}</p>
+								<p class="line-clamp-3 text-sm/6 text-gray-600 underline">Read more</p>
+							</article>
+						</a>
+					))
+				}
+			</div>
+		</div>
+	</div>	
+</MainWebLayout>
